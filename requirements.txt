@@ -1,0 +1,8 @@
+pywin32>=306
+pywin32-ctypes>=0.2.2
+PySide6>=6.6.0
+keyboard>=0.13.5
+psutil>=5.9.8
+pyautogui>=0.9.54
+wmi>=1.5.1
+pyinstaller>=6.4.0
